@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Annam 🎀</title>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet">
@@ -203,7 +204,8 @@
 
 <footer data-text="footer"></footer>
 
-<script src="content.js"></script>
+<!-- always load the newest content (skips the browser's old saved copy) -->
+<script>document.write('<script src="content.js?t=' + Date.now() + '"><\/script>');</script>
 <script>
   let C = window.SITE || {};
   const isPlaceholder = t => /^\s*\[.*\]\s*$/.test(t || '');
