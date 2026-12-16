@@ -11,7 +11,9 @@ window.SITE = {
   ],
   "letterGreeting": "Annam",
   "letterParagraphs": [
-    "Suno, um idk what to even say but imma still yap alot and tum parhlena pls pls pls"
+    "Suno, um idk what to even say but imma still yap alot and tum parhlena pls pls pls",
+    "annam suno i know im a bit late tik that but yk what and how everythings been for me. suno im sorry im sorry i didn't lyk im sorry i didn't see tthe reels im sorry ofr being that troublesome pain in the ass im sorry. ik u say u dont care and u dont give a fuck but my heart says u do. ik u care and ik for sure that i love u more than anything ik that ur my only. me ik something , ik that i love u,love u more than anything. i am maybe not the best, blke im definitely not the best but yk for u ill do whatever ill do everything except letting u go away. yk maybe im crazy, and thats a big maybe. maybe im sure that im crazy. definetly crazy for u. yk my jaan u are the most presious part of my life.\n",
+    "tumse dur nhi rha ja rha. dikhrha hai halke halke tumse jo ye doori barh rhi hai but ye doori sahi jaye na ik lame thaye wala. ur  my goat my janu my love my schwqarze dame my loml my everything. me  kya bataun yar ab bas tum um maybe u would never even love me but u, my love for u. tum mujhme rehti ho u have a place in my heart im sorry.muje kahi nhi jana bs tumhare paas ana hai. to how it was or even closer. please lemme. mene iss bar jo galati krdi wapis nhi hogi i promise. I love u"
   ],
   "signature": "Azam",
   "loveLine": "I love u",
